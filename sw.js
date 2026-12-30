@@ -1,4 +1,4 @@
-const CACHE_NAME = 'math-shuyoufang-g5b-v1';
+const CACHE_NAME = 'math-shuyoufang-g5b-v2';
 const ASSETS = ['./', './index.html', './manifest.json', './icon-180.png', './icon-192.png', './icon-512.png'];
 
 self.addEventListener('install', (e) => {
